@@ -1,4 +1,4 @@
-package OOP;
+package Method;
 
 public class Teacher
 {

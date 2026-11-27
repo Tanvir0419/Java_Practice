@@ -1,6 +1,6 @@
-package OOP;
+package Method;
 
-public class Method
+public class Test
 {
     static void main()
     {

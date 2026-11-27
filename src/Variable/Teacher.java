@@ -1,4 +1,7 @@
 package Variable;
 
-public class Teacher {
+public class Teacher
+{
+    String name, gender;
+    int number;
 }
