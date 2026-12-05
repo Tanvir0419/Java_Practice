@@ -1,4 +1,4 @@
-package OOP24_SuperKeyword;
+package OOP24_SuperMethod;
 public class Test
 {
     static void main()
