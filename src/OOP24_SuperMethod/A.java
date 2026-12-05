@@ -1,5 +1,5 @@
 package OOP24_SuperMethod;
-public class Super
+public class A
 {
     void display()
     {

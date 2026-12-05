@@ -1,5 +1,5 @@
-package OOP23_SuperKeyword;
-public class Sub extends Super
+package OOP23_SuperVariable;
+public class B extends A
 {
     int x = 5;
     void display()

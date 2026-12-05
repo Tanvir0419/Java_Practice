@@ -1,9 +1,9 @@
-package OOP23_SuperKeyword;
+package OOP23_SuperVariable;
 public class Test
 {
     static void main()
     {
-        Sub obj = new Sub();
+        B obj = new B();
         obj.display();
     }
 }

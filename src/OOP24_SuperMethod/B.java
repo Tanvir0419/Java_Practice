@@ -1,5 +1,5 @@
 package OOP24_SuperMethod;
-public class Sub extends Super
+public class B extends A
 {
     @Override
     void display()
